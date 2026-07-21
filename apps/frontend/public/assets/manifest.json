@@ -1,0 +1,1724 @@
+{
+  "source": "Discover Hotels For Your Next Trip - Google hotels",
+  "description": "Scraped Google Hotels media, organized for the frontend clone",
+  "categories": {
+    "icons": 110,
+    "ui": 15,
+    "map": 13,
+    "destinations": 2,
+    "hotels": 56
+  },
+  "files": [
+    {
+      "path": "/assets/icons/icon-001.svg",
+      "category": "icons",
+      "original": "download (1).svg",
+      "bytes": 197,
+      "md5": "094f14791cca",
+      "note": "from download (1).svg"
+    },
+    {
+      "path": "/assets/icons/icon-002.svg",
+      "category": "icons",
+      "original": "download (2).svg",
+      "bytes": 226,
+      "md5": "89b43db7926b",
+      "note": "from download (2).svg"
+    },
+    {
+      "path": "/assets/icons/icon-003.svg",
+      "category": "icons",
+      "original": "download (3).svg",
+      "bytes": 224,
+      "md5": "d78f7e4442fb",
+      "note": "from download (3).svg"
+    },
+    {
+      "path": "/assets/icons/icon-004.svg",
+      "category": "icons",
+      "original": "download (4).svg",
+      "bytes": 367,
+      "md5": "577b508cc0be",
+      "note": "from download (4).svg"
+    },
+    {
+      "path": "/assets/icons/icon-005.svg",
+      "category": "icons",
+      "original": "download (5).svg",
+      "bytes": 150,
+      "md5": "9239601f25ec",
+      "note": "from download (5).svg"
+    },
+    {
+      "path": "/assets/icons/icon-006.svg",
+      "category": "icons",
+      "original": "download (6).svg",
+      "bytes": 201,
+      "md5": "cdf1c40a22f5",
+      "note": "from download (6).svg"
+    },
+    {
+      "path": "/assets/icons/icon-007.svg",
+      "category": "icons",
+      "original": "download (7).svg",
+      "bytes": 814,
+      "md5": "10a3ffc91742",
+      "note": "from download (7).svg"
+    },
+    {
+      "path": "/assets/icons/icon-008.svg",
+      "category": "icons",
+      "original": "download (8).svg",
+      "bytes": 185,
+      "md5": "652610997e96",
+      "note": "from download (8).svg"
+    },
+    {
+      "path": "/assets/icons/icon-009.svg",
+      "category": "icons",
+      "original": "download (9).svg",
+      "bytes": 162,
+      "md5": "dcc6a8a91ca0",
+      "note": "from download (9).svg"
+    },
+    {
+      "path": "/assets/icons/icon-010.svg",
+      "category": "icons",
+      "original": "download (10).svg",
+      "bytes": 147,
+      "md5": "ef925a60d5e4",
+      "note": "from download (10).svg"
+    },
+    {
+      "path": "/assets/icons/icon-011.svg",
+      "category": "icons",
+      "original": "download (11).svg",
+      "bytes": 160,
+      "md5": "60c9f70cef8b",
+      "note": "from download (11).svg"
+    },
+    {
+      "path": "/assets/icons/icon-012.svg",
+      "category": "icons",
+      "original": "download (12).svg",
+      "bytes": 160,
+      "md5": "b7df95746efd",
+      "note": "from download (12).svg"
+    },
+    {
+      "path": "/assets/icons/icon-013.svg",
+      "category": "icons",
+      "original": "download (13).svg",
+      "bytes": 160,
+      "md5": "f5bc9767668c",
+      "note": "from download (13).svg"
+    },
+    {
+      "path": "/assets/icons/icon-014.svg",
+      "category": "icons",
+      "original": "download (14).svg",
+      "bytes": 156,
+      "md5": "70c095cd08a1",
+      "note": "from download (14).svg"
+    },
+    {
+      "path": "/assets/icons/icon-015.svg",
+      "category": "icons",
+      "original": "download (15).svg",
+      "bytes": 163,
+      "md5": "6f33c5ebdf46",
+      "note": "from download (15).svg"
+    },
+    {
+      "path": "/assets/icons/icon-016.svg",
+      "category": "icons",
+      "original": "download (16).svg",
+      "bytes": 190,
+      "md5": "9f5bdd59ec04",
+      "note": "from download (16).svg"
+    },
+    {
+      "path": "/assets/icons/icon-017.svg",
+      "category": "icons",
+      "original": "download (17).svg",
+      "bytes": 393,
+      "md5": "27bd7b1572da",
+      "note": "from download (17).svg"
+    },
+    {
+      "path": "/assets/icons/icon-018.svg",
+      "category": "icons",
+      "original": "download (18).svg",
+      "bytes": 340,
+      "md5": "7d76f29754f1",
+      "note": "from download (18).svg"
+    },
+    {
+      "path": "/assets/icons/icon-019.svg",
+      "category": "icons",
+      "original": "download (19).svg",
+      "bytes": 279,
+      "md5": "7b3ddc927e02",
+      "note": "from download (19).svg"
+    },
+    {
+      "path": "/assets/icons/icon-020.svg",
+      "category": "icons",
+      "original": "download (20).svg",
+      "bytes": 162,
+      "md5": "e6dec8cac202",
+      "note": "from download (20).svg"
+    },
+    {
+      "path": "/assets/icons/icon-021.svg",
+      "category": "icons",
+      "original": "download (21).svg",
+      "bytes": 363,
+      "md5": "23b48b8231a7",
+      "note": "from download (21).svg"
+    },
+    {
+      "path": "/assets/icons/icon-022.svg",
+      "category": "icons",
+      "original": "download (22).svg",
+      "bytes": 438,
+      "md5": "69a6820532aa",
+      "note": "from download (22).svg"
+    },
+    {
+      "path": "/assets/icons/icon-023.svg",
+      "category": "icons",
+      "original": "download (23).svg",
+      "bytes": 255,
+      "md5": "be4502939aa5",
+      "note": "from download (23).svg"
+    },
+    {
+      "path": "/assets/icons/icon-024.svg",
+      "category": "icons",
+      "original": "download (24).svg",
+      "bytes": 324,
+      "md5": "d6008b22c753",
+      "note": "from download (24).svg"
+    },
+    {
+      "path": "/assets/icons/icon-025.svg",
+      "category": "icons",
+      "original": "download (25).svg",
+      "bytes": 383,
+      "md5": "110510164609",
+      "note": "from download (25).svg"
+    },
+    {
+      "path": "/assets/icons/icon-026.svg",
+      "category": "icons",
+      "original": "download (26).svg",
+      "bytes": 291,
+      "md5": "77a866922f5e",
+      "note": "from download (26).svg"
+    },
+    {
+      "path": "/assets/icons/icon-027.svg",
+      "category": "icons",
+      "original": "download (27).svg",
+      "bytes": 1242,
+      "md5": "33ab08922930",
+      "note": "from download (27).svg"
+    },
+    {
+      "path": "/assets/icons/icon-028.svg",
+      "category": "icons",
+      "original": "download (28).svg",
+      "bytes": 526,
+      "md5": "ac870f8c648e",
+      "note": "from download (28).svg"
+    },
+    {
+      "path": "/assets/icons/icon-029.svg",
+      "category": "icons",
+      "original": "download (29).svg",
+      "bytes": 485,
+      "md5": "62f7031ff90c",
+      "note": "from download (29).svg"
+    },
+    {
+      "path": "/assets/icons/icon-030.svg",
+      "category": "icons",
+      "original": "download (30).svg",
+      "bytes": 915,
+      "md5": "96175e070b39",
+      "note": "from download (30).svg"
+    },
+    {
+      "path": "/assets/icons/icon-031.svg",
+      "category": "icons",
+      "original": "download (31).svg",
+      "bytes": 569,
+      "md5": "ce30abef6f3e",
+      "note": "from download (31).svg"
+    },
+    {
+      "path": "/assets/icons/icon-032.svg",
+      "category": "icons",
+      "original": "download (32).svg",
+      "bytes": 459,
+      "md5": "d07b472ac6de",
+      "note": "from download (32).svg"
+    },
+    {
+      "path": "/assets/icons/icon-033.svg",
+      "category": "icons",
+      "original": "download (33).svg",
+      "bytes": 348,
+      "md5": "4dd3ee6edb24",
+      "note": "from download (33).svg"
+    },
+    {
+      "path": "/assets/icons/icon-034.svg",
+      "category": "icons",
+      "original": "download (34).svg",
+      "bytes": 354,
+      "md5": "0d321c79064a",
+      "note": "from download (34).svg"
+    },
+    {
+      "path": "/assets/icons/icon-035.svg",
+      "category": "icons",
+      "original": "download (35).svg",
+      "bytes": 443,
+      "md5": "346885398a43",
+      "note": "from download (35).svg"
+    },
+    {
+      "path": "/assets/icons/icon-036.svg",
+      "category": "icons",
+      "original": "download (36).svg",
+      "bytes": 654,
+      "md5": "88cb0f8a7b32",
+      "note": "from download (36).svg"
+    },
+    {
+      "path": "/assets/icons/icon-037.svg",
+      "category": "icons",
+      "original": "download (37).svg",
+      "bytes": 354,
+      "md5": "c47e7e160392",
+      "note": "from download (37).svg"
+    },
+    {
+      "path": "/assets/icons/icon-038.svg",
+      "category": "icons",
+      "original": "download (38).svg",
+      "bytes": 255,
+      "md5": "5832927282f7",
+      "note": "from download (38).svg"
+    },
+    {
+      "path": "/assets/icons/icon-039.svg",
+      "category": "icons",
+      "original": "download (39).svg",
+      "bytes": 369,
+      "md5": "87f098cce55f",
+      "note": "from download (39).svg"
+    },
+    {
+      "path": "/assets/icons/icon-040.svg",
+      "category": "icons",
+      "original": "download (40).svg",
+      "bytes": 282,
+      "md5": "47dd12a30328",
+      "note": "from download (40).svg"
+    },
+    {
+      "path": "/assets/icons/icon-041.svg",
+      "category": "icons",
+      "original": "download (41).svg",
+      "bytes": 281,
+      "md5": "a94be96ae4bf",
+      "note": "from download (41).svg"
+    },
+    {
+      "path": "/assets/icons/icon-042.svg",
+      "category": "icons",
+      "original": "download (42).svg",
+      "bytes": 450,
+      "md5": "52b6e96fb322",
+      "note": "from download (42).svg"
+    },
+    {
+      "path": "/assets/icons/icon-043.svg",
+      "category": "icons",
+      "original": "download (43).svg",
+      "bytes": 351,
+      "md5": "9ae305dcebf3",
+      "note": "from download (43).svg"
+    },
+    {
+      "path": "/assets/icons/icon-044.svg",
+      "category": "icons",
+      "original": "download (44).svg",
+      "bytes": 450,
+      "md5": "3acc8c593f99",
+      "note": "from download (44).svg"
+    },
+    {
+      "path": "/assets/icons/icon-045.svg",
+      "category": "icons",
+      "original": "download (45).svg",
+      "bytes": 351,
+      "md5": "a8c8f8d1b56f",
+      "note": "from download (45).svg"
+    },
+    {
+      "path": "/assets/icons/icon-046.svg",
+      "category": "icons",
+      "original": "download (46).svg",
+      "bytes": 344,
+      "md5": "5a86363a5e31",
+      "note": "from download (46).svg"
+    },
+    {
+      "path": "/assets/icons/icon-047.svg",
+      "category": "icons",
+      "original": "download (47).svg",
+      "bytes": 342,
+      "md5": "fe05931e08a9",
+      "note": "from download (47).svg"
+    },
+    {
+      "path": "/assets/icons/icon-048.svg",
+      "category": "icons",
+      "original": "download (48).svg",
+      "bytes": 313,
+      "md5": "17440fdfd3c3",
+      "note": "from download (48).svg"
+    },
+    {
+      "path": "/assets/icons/icon-049.svg",
+      "category": "icons",
+      "original": "download (49).svg",
+      "bytes": 203,
+      "md5": "49d90de99e75",
+      "note": "from download (49).svg"
+    },
+    {
+      "path": "/assets/icons/icon-050.svg",
+      "category": "icons",
+      "original": "download (50).svg",
+      "bytes": 198,
+      "md5": "0539f4bd36e6",
+      "note": "from download (50).svg"
+    },
+    {
+      "path": "/assets/icons/icon-051.svg",
+      "category": "icons",
+      "original": "download (51).svg",
+      "bytes": 225,
+      "md5": "d23c99b81251",
+      "note": "from download (51).svg"
+    },
+    {
+      "path": "/assets/icons/icon-052.svg",
+      "category": "icons",
+      "original": "download (52).svg",
+      "bytes": 219,
+      "md5": "c229d9021282",
+      "note": "from download (52).svg"
+    },
+    {
+      "path": "/assets/icons/icon-053.svg",
+      "category": "icons",
+      "original": "download (53).svg",
+      "bytes": 217,
+      "md5": "1fe61a7f35e9",
+      "note": "from download (53).svg"
+    },
+    {
+      "path": "/assets/icons/icon-054.svg",
+      "category": "icons",
+      "original": "download (54).svg",
+      "bytes": 302,
+      "md5": "d3c04d1cb762",
+      "note": "from download (54).svg"
+    },
+    {
+      "path": "/assets/icons/icon-055.svg",
+      "category": "icons",
+      "original": "download (55).svg",
+      "bytes": 202,
+      "md5": "37348b30081c",
+      "note": "from download (55).svg"
+    },
+    {
+      "path": "/assets/icons/icon-056.svg",
+      "category": "icons",
+      "original": "download (56).svg",
+      "bytes": 202,
+      "md5": "794306725b34",
+      "note": "from download (56).svg"
+    },
+    {
+      "path": "/assets/icons/icon-057.svg",
+      "category": "icons",
+      "original": "download (57).svg",
+      "bytes": 270,
+      "md5": "f617e493818a",
+      "note": "from download (57).svg"
+    },
+    {
+      "path": "/assets/icons/icon-058.svg",
+      "category": "icons",
+      "original": "download (58).svg",
+      "bytes": 559,
+      "md5": "9c5a0a5a5b62",
+      "note": "from download (58).svg"
+    },
+    {
+      "path": "/assets/icons/icon-059.svg",
+      "category": "icons",
+      "original": "download (59).svg",
+      "bytes": 373,
+      "md5": "944bab4620b4",
+      "note": "from download (59).svg"
+    },
+    {
+      "path": "/assets/icons/icon-060.svg",
+      "category": "icons",
+      "original": "download (60).svg",
+      "bytes": 377,
+      "md5": "ccf713d7f627",
+      "note": "from download (60).svg"
+    },
+    {
+      "path": "/assets/icons/icon-061.svg",
+      "category": "icons",
+      "original": "download (61).svg",
+      "bytes": 416,
+      "md5": "128f4b0ce5bc",
+      "note": "from download (61).svg"
+    },
+    {
+      "path": "/assets/icons/icon-062.svg",
+      "category": "icons",
+      "original": "download (62).svg",
+      "bytes": 181,
+      "md5": "c0a21c5e5069",
+      "note": "from download (62).svg"
+    },
+    {
+      "path": "/assets/icons/icon-063.svg",
+      "category": "icons",
+      "original": "download (63).svg",
+      "bytes": 439,
+      "md5": "d803ad26a318",
+      "note": "from download (63).svg"
+    },
+    {
+      "path": "/assets/icons/icon-064.svg",
+      "category": "icons",
+      "original": "download (64).svg",
+      "bytes": 262,
+      "md5": "3e56d46c9801",
+      "note": "from download (64).svg"
+    },
+    {
+      "path": "/assets/icons/icon-065.svg",
+      "category": "icons",
+      "original": "download (65).svg",
+      "bytes": 618,
+      "md5": "d4c9876a1538",
+      "note": "from download (65).svg"
+    },
+    {
+      "path": "/assets/icons/icon-066.svg",
+      "category": "icons",
+      "original": "download (66).svg",
+      "bytes": 519,
+      "md5": "819a9dc04da6",
+      "note": "from download (66).svg"
+    },
+    {
+      "path": "/assets/icons/icon-067.svg",
+      "category": "icons",
+      "original": "download (67).svg",
+      "bytes": 1541,
+      "md5": "a35f89fd4198",
+      "note": "from download (67).svg"
+    },
+    {
+      "path": "/assets/icons/icon-068.svg",
+      "category": "icons",
+      "original": "download (68).svg",
+      "bytes": 264,
+      "md5": "a0155e11f823",
+      "note": "from download (68).svg"
+    },
+    {
+      "path": "/assets/icons/icon-069.svg",
+      "category": "icons",
+      "original": "download (69).svg",
+      "bytes": 169,
+      "md5": "8aaddb3144f6",
+      "note": "from download (69).svg"
+    },
+    {
+      "path": "/assets/icons/icon-070.svg",
+      "category": "icons",
+      "original": "download (70).svg",
+      "bytes": 195,
+      "md5": "473fd87648ca",
+      "note": "from download (70).svg"
+    },
+    {
+      "path": "/assets/icons/icon-071.svg",
+      "category": "icons",
+      "original": "download (71).svg",
+      "bytes": 195,
+      "md5": "ec2afa3587c3",
+      "note": "from download (71).svg"
+    },
+    {
+      "path": "/assets/icons/icon-072.svg",
+      "category": "icons",
+      "original": "download (72).svg",
+      "bytes": 419,
+      "md5": "ebba08e1c23c",
+      "note": "from download (72).svg"
+    },
+    {
+      "path": "/assets/icons/icon-073.svg",
+      "category": "icons",
+      "original": "download (73).svg",
+      "bytes": 1230,
+      "md5": "48ecbcfc6be4",
+      "note": "from download (73).svg"
+    },
+    {
+      "path": "/assets/icons/icon-074.svg",
+      "category": "icons",
+      "original": "download (74).svg",
+      "bytes": 353,
+      "md5": "b3f9ef7b8385",
+      "note": "from download (74).svg"
+    },
+    {
+      "path": "/assets/icons/icon-075.svg",
+      "category": "icons",
+      "original": "download (75).svg",
+      "bytes": 359,
+      "md5": "729d9c85d7b3",
+      "note": "from download (75).svg"
+    },
+    {
+      "path": "/assets/icons/icon-076.svg",
+      "category": "icons",
+      "original": "download (76).svg",
+      "bytes": 448,
+      "md5": "f14a14c73057",
+      "note": "from download (76).svg"
+    },
+    {
+      "path": "/assets/icons/icon-077.svg",
+      "category": "icons",
+      "original": "download (77).svg",
+      "bytes": 659,
+      "md5": "2dfdbf065f81",
+      "note": "from download (77).svg"
+    },
+    {
+      "path": "/assets/icons/icon-078.svg",
+      "category": "icons",
+      "original": "download (78).svg",
+      "bytes": 255,
+      "md5": "41aca22b6c1d",
+      "note": "from download (78).svg"
+    },
+    {
+      "path": "/assets/icons/icon-079.svg",
+      "category": "icons",
+      "original": "download (79).svg",
+      "bytes": 181,
+      "md5": "f4e3ec733271",
+      "note": "from download (79).svg"
+    },
+    {
+      "path": "/assets/icons/icon-080.svg",
+      "category": "icons",
+      "original": "download (80).svg",
+      "bytes": 163,
+      "md5": "0395e06e3f6f",
+      "note": "from download (80).svg"
+    },
+    {
+      "path": "/assets/icons/icon-081.svg",
+      "category": "icons",
+      "original": "download (81).svg",
+      "bytes": 353,
+      "md5": "0873813acf45",
+      "note": "from download (81).svg"
+    },
+    {
+      "path": "/assets/icons/icon-082.svg",
+      "category": "icons",
+      "original": "download (82).svg",
+      "bytes": 404,
+      "md5": "2405f09dcb59",
+      "note": "from download (82).svg"
+    },
+    {
+      "path": "/assets/icons/icon-083.svg",
+      "category": "icons",
+      "original": "download (83).svg",
+      "bytes": 310,
+      "md5": "2f3cd61aa047",
+      "note": "from download (83).svg"
+    },
+    {
+      "path": "/assets/icons/icon-084.svg",
+      "category": "icons",
+      "original": "download (84).svg",
+      "bytes": 450,
+      "md5": "beca366a2819",
+      "note": "from download (84).svg"
+    },
+    {
+      "path": "/assets/icons/icon-085.svg",
+      "category": "icons",
+      "original": "download (85).svg",
+      "bytes": 595,
+      "md5": "56f472968239",
+      "note": "from download (85).svg"
+    },
+    {
+      "path": "/assets/icons/icon-086.svg",
+      "category": "icons",
+      "original": "download (86).svg",
+      "bytes": 370,
+      "md5": "92df49740cb5",
+      "note": "from download (86).svg"
+    },
+    {
+      "path": "/assets/icons/icon-087.svg",
+      "category": "icons",
+      "original": "download (87).svg",
+      "bytes": 593,
+      "md5": "09c748103061",
+      "note": "from download (87).svg"
+    },
+    {
+      "path": "/assets/icons/icon-088.svg",
+      "category": "icons",
+      "original": "download (88).svg",
+      "bytes": 737,
+      "md5": "1a91ef8d96ab",
+      "note": "from download (88).svg"
+    },
+    {
+      "path": "/assets/icons/icon-089.svg",
+      "category": "icons",
+      "original": "download (89).svg",
+      "bytes": 212,
+      "md5": "fd9f0aba209e",
+      "note": "from download (89).svg"
+    },
+    {
+      "path": "/assets/icons/icon-090.svg",
+      "category": "icons",
+      "original": "download (90).svg",
+      "bytes": 406,
+      "md5": "55daef2187e9",
+      "note": "from download (90).svg"
+    },
+    {
+      "path": "/assets/icons/icon-091.svg",
+      "category": "icons",
+      "original": "download (91).svg",
+      "bytes": 1516,
+      "md5": "1e18b7a845a1",
+      "note": "from download (91).svg"
+    },
+    {
+      "path": "/assets/icons/icon-092.svg",
+      "category": "icons",
+      "original": "download (92).svg",
+      "bytes": 634,
+      "md5": "3a46ad974f80",
+      "note": "from download (92).svg"
+    },
+    {
+      "path": "/assets/icons/icon-093.svg",
+      "category": "icons",
+      "original": "download (93).svg",
+      "bytes": 328,
+      "md5": "0468d27a938f",
+      "note": "from download (93).svg"
+    },
+    {
+      "path": "/assets/icons/icon-094.svg",
+      "category": "icons",
+      "original": "download (94).svg",
+      "bytes": 425,
+      "md5": "821d6680b497",
+      "note": "from download (94).svg"
+    },
+    {
+      "path": "/assets/icons/icon-095.svg",
+      "category": "icons",
+      "original": "download (95).svg",
+      "bytes": 478,
+      "md5": "4a2f4a448d23",
+      "note": "from download (95).svg"
+    },
+    {
+      "path": "/assets/icons/icon-096.svg",
+      "category": "icons",
+      "original": "download (96).svg",
+      "bytes": 487,
+      "md5": "b045b590235b",
+      "note": "from download (96).svg"
+    },
+    {
+      "path": "/assets/icons/icon-097.svg",
+      "category": "icons",
+      "original": "download (97).svg",
+      "bytes": 302,
+      "md5": "4363002af13e",
+      "note": "from download (97).svg"
+    },
+    {
+      "path": "/assets/icons/icon-098.svg",
+      "category": "icons",
+      "original": "download (98).svg",
+      "bytes": 247,
+      "md5": "d22b765f2cdd",
+      "note": "from download (98).svg"
+    },
+    {
+      "path": "/assets/icons/icon-099.svg",
+      "category": "icons",
+      "original": "download (99).svg",
+      "bytes": 557,
+      "md5": "1afb96e02109",
+      "note": "from download (99).svg"
+    },
+    {
+      "path": "/assets/icons/icon-100.svg",
+      "category": "icons",
+      "original": "download (100).svg",
+      "bytes": 302,
+      "md5": "160524b6f8b5",
+      "note": "from download (100).svg"
+    },
+    {
+      "path": "/assets/icons/icon-101.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.224.svg",
+      "bytes": 301,
+      "md5": "c2410d5a4d5c",
+      "note": "from download - 2026-07-21T122257.224.svg"
+    },
+    {
+      "path": "/assets/icons/icon-102.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.327.svg",
+      "bytes": 460,
+      "md5": "a56dd27016bd",
+      "note": "from download - 2026-07-21T122257.327.svg"
+    },
+    {
+      "path": "/assets/icons/icon-103.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.427.svg",
+      "bytes": 569,
+      "md5": "3dc1ab838053",
+      "note": "from download - 2026-07-21T122257.427.svg"
+    },
+    {
+      "path": "/assets/icons/icon-104.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.529.svg",
+      "bytes": 215,
+      "md5": "a38eb9ead4d9",
+      "note": "from download - 2026-07-21T122257.529.svg"
+    },
+    {
+      "path": "/assets/icons/icon-105.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.632.svg",
+      "bytes": 1688,
+      "md5": "6acc75b900bc",
+      "note": "from download - 2026-07-21T122257.632.svg"
+    },
+    {
+      "path": "/assets/icons/icon-106.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.733.svg",
+      "bytes": 243,
+      "md5": "e476da4d564b",
+      "note": "from download - 2026-07-21T122257.733.svg"
+    },
+    {
+      "path": "/assets/icons/icon-107.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.834.svg",
+      "bytes": 360,
+      "md5": "8cd8ed925575",
+      "note": "from download - 2026-07-21T122257.834.svg"
+    },
+    {
+      "path": "/assets/icons/icon-108.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122257.936.svg",
+      "bytes": 359,
+      "md5": "c456b0ec7ceb",
+      "note": "from download - 2026-07-21T122257.936.svg"
+    },
+    {
+      "path": "/assets/icons/icon-109.svg",
+      "category": "icons",
+      "original": "download - 2026-07-21T122258.038.svg",
+      "bytes": 250,
+      "md5": "ede71359f674",
+      "note": "from download - 2026-07-21T122258.038.svg"
+    },
+    {
+      "path": "/assets/icons/icon-110.svg",
+      "category": "icons",
+      "original": "download.svg",
+      "bytes": 191,
+      "md5": "4bffe1eeee94",
+      "note": "from download.svg"
+    },
+    {
+      "path": "/assets/ui/plan-your-stay.png",
+      "category": "ui",
+      "original": "imgi_2_plan_your_stay@2x.png",
+      "bytes": 28928,
+      "md5": "e2d933445797",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "/assets/ui/no-destination.png",
+      "category": "ui",
+      "original": "imgi_3_no_destination@2x.png",
+      "bytes": 18275,
+      "md5": "14ecee4b1fa2",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "/assets/ui/no-results.png",
+      "category": "ui",
+      "original": "imgi_4_no_results@2x.png",
+      "bytes": 32709,
+      "md5": "3f5c121e9fb9",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "/assets/ui/google-g.png",
+      "category": "ui",
+      "original": "imgi_252_googleg_48dp.png",
+      "bytes": 2055,
+      "md5": "624ac899620d",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "path": "/assets/ui/al-icon.png",
+      "category": "ui",
+      "original": "imgi_245_al-icon.png",
+      "bytes": 271,
+      "md5": "6adace3c922a",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "path": "/assets/ui/broken-image-18.png",
+      "category": "ui",
+      "original": "imgi_246_broken_image_grey600_18dp.png",
+      "bytes": 412,
+      "md5": "a72a249addf3",
+      "width": 18,
+      "height": 18
+    },
+    {
+      "path": "/assets/ui/broken-image-36.png",
+      "category": "ui",
+      "original": "imgi_247_broken_image_grey600_18dp.png",
+      "bytes": 742,
+      "md5": "bbbb39361a99",
+      "width": 36,
+      "height": 36
+    },
+    {
+      "path": "/assets/ui/avatar-32.png",
+      "category": "ui",
+      "original": "imgi_1_AF2bZyhDyF9FPXCfMKh86-LA2zk4O-xA--JpyPtnD9rjed2Udw=s32-c-mo.png",
+      "bytes": 286,
+      "md5": "dc75222a1edb",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "path": "/assets/ui/avatar-64.png",
+      "category": "ui",
+      "original": "imgi_73_AF2bZyhDyF9FPXCfMKh86-LA2zk4O-xA--JpyPtnD9rjed2Udw=s64-c-mo.png",
+      "bytes": 486,
+      "md5": "a32ed425790b",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "path": "/assets/ui/placeholder-01.jpg",
+      "category": "ui",
+      "original": "imgi_10_images.jpg",
+      "bytes": 289315,
+      "md5": "0c0e575c29e6",
+      "note": "generic images.jpg placeholder",
+      "width": 1080,
+      "height": 718
+    },
+    {
+      "path": "/assets/ui/placeholder-02.jpg",
+      "category": "ui",
+      "original": "imgi_12_images.jpg",
+      "bytes": 188264,
+      "md5": "00f841f02e6d",
+      "note": "generic images.jpg placeholder",
+      "width": 1080,
+      "height": 603
+    },
+    {
+      "path": "/assets/ui/placeholder-03.jpg",
+      "category": "ui",
+      "original": "imgi_5_images.jpg",
+      "bytes": 219113,
+      "md5": "2b05d4625eb5",
+      "note": "generic images.jpg placeholder",
+      "width": 1080,
+      "height": 720
+    },
+    {
+      "path": "/assets/ui/placeholder-04.jpg",
+      "category": "ui",
+      "original": "imgi_6_images.jpg",
+      "bytes": 196040,
+      "md5": "c17410e17469",
+      "note": "generic images.jpg placeholder",
+      "width": 1080,
+      "height": 720
+    },
+    {
+      "path": "/assets/ui/placeholder-05.jpg",
+      "category": "ui",
+      "original": "imgi_7_images.jpg",
+      "bytes": 216512,
+      "md5": "69ee55b47d12",
+      "note": "generic images.jpg placeholder",
+      "width": 1080,
+      "height": 715
+    },
+    {
+      "path": "/assets/ui/placeholder-06.jpg",
+      "category": "ui",
+      "original": "imgi_8_images.jpg",
+      "bytes": 198556,
+      "md5": "b0bf762d74cd",
+      "note": "generic images.jpg placeholder",
+      "width": 1080,
+      "height": 810
+    },
+    {
+      "path": "/assets/map/map-tile-vt.webp",
+      "category": "map",
+      "original": "imgi_44_vt.webp",
+      "bytes": 702,
+      "md5": "4f904932bd16",
+      "note": "deduped \u2014 all vt.webp were identical",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "/assets/map/map-tiles-01.png",
+      "category": "map",
+      "original": "imgi_56_tiles.png",
+      "bytes": 128325,
+      "md5": "65fba656dc4f",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-02.png",
+      "category": "map",
+      "original": "imgi_57_tiles.png",
+      "bytes": 121721,
+      "md5": "d41aadc41b0b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-03.png",
+      "category": "map",
+      "original": "imgi_58_tiles.png",
+      "bytes": 119185,
+      "md5": "460fccff53e9",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-04.png",
+      "category": "map",
+      "original": "imgi_59_tiles.png",
+      "bytes": 116211,
+      "md5": "4979f0268b9a",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-05.png",
+      "category": "map",
+      "original": "imgi_60_tiles.png",
+      "bytes": 127571,
+      "md5": "a90bb5d90b85",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-06.png",
+      "category": "map",
+      "original": "imgi_61_tiles.png",
+      "bytes": 139571,
+      "md5": "48bb2bc8a4d0",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-07.png",
+      "category": "map",
+      "original": "imgi_62_tiles.png",
+      "bytes": 137616,
+      "md5": "a02ddf7c41e9",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-08.png",
+      "category": "map",
+      "original": "imgi_63_tiles.png",
+      "bytes": 104174,
+      "md5": "aa6393fcf3c3",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-09.png",
+      "category": "map",
+      "original": "imgi_64_tiles.png",
+      "bytes": 110459,
+      "md5": "05166fc79c65",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-10.png",
+      "category": "map",
+      "original": "imgi_65_tiles.png",
+      "bytes": 121444,
+      "md5": "e694ed4d0f24",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-11.png",
+      "category": "map",
+      "original": "imgi_66_tiles.png",
+      "bytes": 114807,
+      "md5": "e8e59f9127bc",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/map/map-tiles-12.png",
+      "category": "map",
+      "original": "imgi_67_tiles.png",
+      "bytes": 121049,
+      "md5": "c4754657f43b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/assets/destinations/destination-01.jpg",
+      "category": "destinations",
+      "original": "imgi_104_PJQ_MbQgRhlcrtXbWwq0q0V2AeQMMMskcb708W_dFzbMY2g5wJUMs7C6D65dAmwwwN9QxbNVL2w3-2bVgY01H0_1Gb12CEhYdwC1VYRtTYi0CybCzHP0CfJLDhUFe4zGySu4ZuT619eB5jzjkZCevMW_VDr1Rw=w432-h240-n-k-no-v1-rj.jpg",
+      "bytes": 16501,
+      "md5": "51bee4d26124",
+      "width": 432,
+      "height": 240
+    },
+    {
+      "path": "/assets/destinations/destination-02.jpg",
+      "category": "destinations",
+      "original": "imgi_105_RZDI-tFdTl42m_M25BqoAxcvVYGPygOZQ8qPWm2hduNHCQlxEl2i5VzmgkXhDoB1M0QCtU0XEHpfDZUf94G1YYkN-vB2apCs3rubNwWmDuV9mm53vZZj4FHD1rclamAnkjPWYbpEYo1Bn-9mwep3oNmNx4aY-A=w432-h240-n-k-no-v1-rj.jpg",
+      "bytes": 19789,
+      "md5": "9cd5e66a12d7",
+      "width": 432,
+      "height": 240
+    },
+    {
+      "path": "/assets/hotels/lemon-tree-executive-twin-room.jpg",
+      "category": "hotels",
+      "original": "imgi_256_Lemon-Tree-Hotel-Electronics-City-Bengaluru-Bengaluru-Undefined-Executive-Twin-Room.jpg",
+      "bytes": 285264,
+      "md5": "729709f8c6ec",
+      "width": 2250,
+      "height": 1500
+    },
+    {
+      "path": "/assets/hotels/lemon-tree-reception.jpg",
+      "category": "hotels",
+      "original": "imgi_257_Lemon-Tree-Hotel-Electronics-City-Bengaluru-Bengaluru-Undefined-Reception-Counter.jpg",
+      "bytes": 225426,
+      "md5": "2ab49656d0b7",
+      "width": 2250,
+      "height": 1500
+    },
+    {
+      "path": "/assets/hotels/treebo-trend-oyster-inn.jpg",
+      "category": "hotels",
+      "original": "imgi_272_treebo-trend-oyster-inn.jpg",
+      "bytes": 193398,
+      "md5": "7a560b3dc668",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "path": "/assets/hotels/hotel-hb-room-013.jpg",
+      "category": "hotels",
+      "original": "imgi_258_124577a_hb_r_013.jpg",
+      "bytes": 836320,
+      "md5": "284a6d8448ff",
+      "width": 3750,
+      "height": 2233
+    },
+    {
+      "path": "/assets/hotels/hotel-hb-kitchen-008.jpg",
+      "category": "hotels",
+      "original": "imgi_259_124577a_hb_k_008.jpg",
+      "bytes": 618898,
+      "md5": "a087175a670d",
+      "width": 3750,
+      "height": 2175
+    },
+    {
+      "path": "/assets/hotels/hotel-hb-lobby-007.jpg",
+      "category": "hotels",
+      "original": "imgi_262_1052804a_hb_l_007_20250313_033236.jpg",
+      "bytes": 278815,
+      "md5": "60032c0b866c",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "path": "/assets/hotels/hotel-hb-facade-003.jpg",
+      "category": "hotels",
+      "original": "imgi_263_1052804a_hb_f_003.jpg",
+      "bytes": 145104,
+      "md5": "eefebe4f1214",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "path": "/assets/hotels/hotel-hb-facade-002.jpg",
+      "category": "hotels",
+      "original": "imgi_264_1052804a_hb_f_002.jpg",
+      "bytes": 145735,
+      "md5": "1f641de52c8d",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "path": "/assets/hotels/hotel-hb-room-014.jpg",
+      "category": "hotels",
+      "original": "imgi_266_1052804a_hb_r_014_20250313_033231.jpg",
+      "bytes": 163117,
+      "md5": "a7569246767a",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-01.webp",
+      "category": "hotels",
+      "original": "imgi_100_AHRPTWkcMVWjYXNddUjLGh7b2Xn79JkZLOMgQHG_qQV5fi5H1ATQPYrmYA6pIME6neQwb5cidX6MP6VyjUuxCBHPqvEpJT62LhepRPe0UFX2O3itP1lATVlEsHwxAKGTES_lmj0IOds=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 41962,
+      "md5": "cc72c450123a",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-02.webp",
+      "category": "hotels",
+      "original": "imgi_101_AHRPTWlB_v5V72S36WK7adU_teK-OGTQhsqK7gkqVVFjX5Jgh7P1KG78DVXY8vVlkTwaq29IJeAzF-TUqu6ciwgYWevS__ydJt7C3ggWcIJSKckJCAKj7ubnhpyiTAdk9iL9sFp2zqFERQ=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 37094,
+      "md5": "d1b4815ff38d",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-03.webp",
+      "category": "hotels",
+      "original": "imgi_102_AHRPTWkulHGsV01_XHIsDdY8V2-DcVE9-BACRONdPuUGJ0vfnyYU7SyMQJAmE_hlVtRhYWhFinzxj6XZkk8Rf99bdu0Sek_tkfx8HjFwPA4fmjsni2O8qjiOS_pD1v5jexfnH-wcdXOM=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 9604,
+      "md5": "cb966bc101ba",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-04.webp",
+      "category": "hotels",
+      "original": "imgi_103_AHRPTWn55Q5vj21dZSxIFtusfB13zGBgj27g96r9pJ_gdVpnCfj-qN9PZai6UIjRvpfSp0YHTF18btuPFJvIaV--HGYqzvOmMrmr8Fo9BEYehO9O1ZBgTb-vFc2ec7FNLqyaIPOFyeDb=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 10854,
+      "md5": "7b7f30d8b2c2",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-thumb-01.jpg",
+      "category": "hotels",
+      "original": "imgi_11_AHRPTWnHOcyR4IwB8hUAfMRZr5SrZuXeJyWjDA4vJ6CvWaFXUllO4E0j0dtGLGw_C7e8n9z8e3-ZLbKWortSBaPvwJB6U1SRKsYglB3k4ZEt1kdZDwt44WJQBO58whrNWCQrVnyT34g=w114-h114-n-k-no-v1-rj.jpg",
+      "bytes": 4089,
+      "md5": "2d36a8db4d13",
+      "note": "small listing thumb",
+      "width": 114,
+      "height": 114
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-05.webp",
+      "category": "hotels",
+      "original": "imgi_74_ALd4DhGytYt75YQ9hUaFlQkkugcpOMkheNN-eetUZidikolQ4ZQ2sR8WeX_sxmkEeFkpJzBeSbOn67yfAnjF4YXBFNaE-5qcXhS6Z7aGLCPmnpqaw2gtFgXMCqYv0EVp31ubLCsQLDyrm6ZrkyBsRO_gpZ-vHVXHWj7TeYN0Crjty6T5JEj6BoWcoxDF=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 18100,
+      "md5": "4baf84bdfe79",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-06.webp",
+      "category": "hotels",
+      "original": "imgi_75_AHRPTWkteTRo4wjcv-NO6W3tAzaKlX68VNk0JCkK7l62VWt9KKTaqpiBrjVGGjEVxNBhBjSNQh1CPpsSKyLJOzF0seOs6L9lWUv0_lxCn0oubTrIm3UB3_lAdBK1JkTtq4GWMMBqOl14Tex-VN60=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 33262,
+      "md5": "aaf6bc2430ea",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-07.webp",
+      "category": "hotels",
+      "original": "imgi_76_AHRPTWnVawkyVUv3CUopAct1ecWnbAKWOidsGEw2ySdZPk7nTpaPIgRZqjLubMBQs5Ho2rJ_KVuB4axE8IxzqZfN2zX8lBHqiGZlFq0_Rdt2PI1p2qA1518SSt0XzNY36Pxyr1MBSrIrPF1_-oNr=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 16826,
+      "md5": "e3981a1f8b62",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-08.webp",
+      "category": "hotels",
+      "original": "imgi_77_AHRPTWkVSJRO4j5BG9KcMrK6lf0yZkBHfZCdB8scKua19kKXEYIfkm59xImWzpzWVvIov2vgGT8jJ9JmvTmXWUMSeBy0weGCDT6DvUAPSqQI0UX_kNhm8CaPiNRKYnwNzwv4wFFIJmJpo-6a8BM=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 9752,
+      "md5": "5f100524755d",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-09.webp",
+      "category": "hotels",
+      "original": "imgi_78_ALd4DhH8n-8p5hUVghjI0IjpiYi75-28YaUPzpO6HwJyAH7lPztDl41Ew8exKQ_snYKaxTf4nXfDoIy9HWs7GD0uFZtLiSjSX01nq8E8zMwPg09Ea55dsuWr9fpe_1ZxNUlloTSqzL5dl7sGsiNldYWzBaZ0-7ivwL6alXTBJHM9WGruyFj7Tt_jeX4=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 15936,
+      "md5": "b9eec0dfdc3c",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-10.webp",
+      "category": "hotels",
+      "original": "imgi_79_ALd4DhEoO5N1kbUwbOe_pNpPX-wwocGl4MHycrbJtelIne2YXYjIOGqbbXcvZ32p_u-ZcFvk9Oc1x2X7kRNkUv7WaCqfChB1TZ0mGh6toj9rInu0hJK9b0TYd5E71Xk9mw90d9zFrZoucWi10qiKuRA3CGpCbkftexpa7cHSh0GEDw_lvIa-NEIAlfRh=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 14308,
+      "md5": "f244ce895902",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-11.webp",
+      "category": "hotels",
+      "original": "imgi_80_AHRPTWkjZUxQBCPRezlwJsA8o7ZulgJJWzxpuWVtrrsQnj1vBr3b6MUSRDEFdowgRwnf0TbmX2TzS_L5hHWywEPWcMLRmW0DauvM4--SMfq7tZaOHDXpBmniU943WQQoHJWl9ctDPGx9=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 16608,
+      "md5": "577602d48fab",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-12.webp",
+      "category": "hotels",
+      "original": "imgi_81_AHRPTWmRfQw3YMe_IJInMREuXV_exJZXMolDQIyXD1a5B4ka-0znDITL83D8pxqIdUZ9v2O6dmKavedv-B7GDSJMinGLFSYzTNA9YxEVx9GYUSf7koiIuHh0TeyO36rr1MpWVQzuV1_g=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 20802,
+      "md5": "85980e35a538",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-13.webp",
+      "category": "hotels",
+      "original": "imgi_82_AHRPTWkt8lnGfsvqReYcxd0K76uCtN-Xgots83EC4N-gX4tnue5Nv7iTJLxaPE0brvVGW_64_eaGSCUjXrH6zoU7ZnvtBcXdSoY-Tnk4FufpYctcj76UoAEPK7JOfEi8foA9RxEhVIUotg=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 17538,
+      "md5": "cd1d3aa9af60",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-14.webp",
+      "category": "hotels",
+      "original": "imgi_83_AHRPTWnIcIMDNfVlbO2AkPSdToGAfLYY__WlLXgh7Dsr1VeHiDuj8mgF0hom5W2DTsSDwntk8GbZqp9LnHm0molYUBjrZpoXjMuvWpXbYnn6fXTdR3Qu2WX1excLjPO6EwdN0qGwPdztiA=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 18130,
+      "md5": "b3ea549da3d8",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-15.webp",
+      "category": "hotels",
+      "original": "imgi_84_AHRPTWklawpvHHcNwFWbmxdG5ETiJx2vNIWsQQpH4R-w7H76Ih1ir4YJkkYaBii-dYp_lGUuwDnQsshU56mWGZlI27VT4FgXT7GCMOBlYHM-yPMWa9qRel-pFHYq7YlgpW_4UTqb3Ps4-g=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 19780,
+      "md5": "bb2076cc8ac1",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-16.webp",
+      "category": "hotels",
+      "original": "imgi_85_AHRPTWlTo6KwWd1tinG9e3o2ecvQIwKhxIVsRigCr-UKDTOT0BjJ1JSJXrCY6gfph4ykpFZfDmBu3qikoUYqglnYSBGK0RBwMcP6pkE2xQY15hX_0sAjAk87UHhZFvBcVT-u5rRecONk=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 20334,
+      "md5": "c5cf7d383553",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-17.webp",
+      "category": "hotels",
+      "original": "imgi_86_AHRPTWn-c3ikMyjPTe8dviUzRblnK8X3rrazPe7BRtMAASXoIS7zM24nytO4ytAyPt9nQL7kdJFZ-RID1s7UxUZMQRMnPYUCI3YMKuRTUSnbyKe01pcSW_O8nDRAdiP47IjVOL8Yi6mZXg=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 25412,
+      "md5": "33fe5d48af1a",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-18.webp",
+      "category": "hotels",
+      "original": "imgi_87_ALd4DhGfSGihbcD3HNpu_E4yCiINnknAbUF_7QenrIh-WuOTHqyMrSIae5otaYyDgkYl8UVxUicOJusDIso6EQQ6BouOGDzSatkqWzS0UI7FyvQ87DGCQp4p2gGxTVnjvqbWf5btNkldeR25Lxd6X8zpZu1oGO2vgs48SDnSPRzzyj5f3I3TsE81vuXn=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 24332,
+      "md5": "ff7aad18c1d2",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-19.webp",
+      "category": "hotels",
+      "original": "imgi_88_ALd4DhEghNFRtK1lloYzvJEcZoS5-xs0TvCCs1uq-fIB99XtvxrXc3_kQBdcSxjaVwrQ5mOmPN4s2_7BN1gJjAvetMlZBKM7OAzHTvF2Mu4HJv2-nzEPmlyIk6AW7olfewOVczNORc0l3PRpDyS9oPXa8R9l5SglBkRymx58NbWc7NXydIv9TwQjoq9R=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 41444,
+      "md5": "0db4e9ae35ac",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-20.webp",
+      "category": "hotels",
+      "original": "imgi_89_AHRPTWmj1igbeMW9EZaHpCXRnM0kgmrBsH6lA9N8malkQxBk-Ivab-jxp-VIYB2-kVKIpwwnBhfQfyfa1Wsqx3qleZPoMIhF4oUSze96yYgnqQ2fleOzRRVrs6KFKOIXLHfpPStcUV93=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 22518,
+      "md5": "a92cb7e6d29b",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-21.webp",
+      "category": "hotels",
+      "original": "imgi_90_AHRPTWltjS6BJeExCSoQ9-LvC_t_5uz8GVmBFRMDInYqpOk8t4XFtwe2LGsOZVc9Nx8vspasLXIEc6Yg-A9rXJdyrMaTwNo6sTqEAlmJE8fXxbBgzG_7JG_y0qL5aU8gXq7Y0RC10mGF=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 35822,
+      "md5": "d673be3f1d94",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-22.webp",
+      "category": "hotels",
+      "original": "imgi_91_AHRPTWnITWOkK_o5iV3oKJtQt5_2Pqj6V5bVFCmXoxW3ADuuttNrUrSm5JTesRsGnCY_vIMVwteTOz2Wlaky_sEQGw1mWIZUIEbCR28vbM0u4v9_gCF-LwQhJ8I86891C-3nY4ZNsJiqdA=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 31096,
+      "md5": "9c2c4cc104f6",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-23.webp",
+      "category": "hotels",
+      "original": "imgi_92_ALd4DhE87-T-k_EsiPUDhooxZMhI7qAQL31kbWUpMOjGeKtAlzDYHa5qjMDVQVP10-AcmFdg2GbpTXbkjXAPIsGaIOpNT-SrhujkEq1SmcrAh_wje_JFXTvZy8OW0r-L89irlkYhKbB-QeG_Pm-wto5T5pvG1Bs1qe0HnBPlc6j_3TuK35FeFUHKkp4=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 11450,
+      "md5": "8165554cee96",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-24.webp",
+      "category": "hotels",
+      "original": "imgi_93_AHRPTWmhb0Dr0zMy7_yOhnPFy9_-NpDcuMK_oEmndNlRFP5o1a5gzBN_Ocdo2VYiXkDJqT7G6_yuO491QOTAwYleifeCTPlSO2_KABXk5ILbR57_7MhlyiajrghGs-eSzJc9-KqVeGg=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 48092,
+      "md5": "e9b6d172d293",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-25.webp",
+      "category": "hotels",
+      "original": "imgi_94_ALd4DhECLHZ4NAZeORoyQGKZ0Gd51b4s2syvNgvnwAQ5KQcuWA_IVteR1Ja342l-B-vbBAQxr5o7GjO2urZEikkHKT8Bmej8sQDm7H1GMcJ-8yLDhRpLULlkkDgsDMjW-udspBwc006rUmCbvrH3qpiLRAGOTbwHAm6bpi-J_k1d3FITSNqE9zB0F9kvEQ=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 18738,
+      "md5": "0140f873d147",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-26.webp",
+      "category": "hotels",
+      "original": "imgi_95_AHRPTWnZC0dQo1WktSLtogzxErEgXevErd2SnnvvDYR6ijkEC7x5MbsAUg4qMayuKPhJF03JZTga6rCzTJiflv4BNWbBhYgyko3xZSHUsh5VVdBOfKdQTpoerAfruqvb8ZF3i2HtGMlTwQ-yh_IP=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 57846,
+      "md5": "47f02cb2e106",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-27.webp",
+      "category": "hotels",
+      "original": "imgi_96_AHRPTWmuTSomZV-kU_u64eBrjonm6oe854pwGOLYM5e0DGpMpK8v5DXJBICzSU8fgZlqwS5sQlcbrqjjOBDcNL3CipPeTLSIAOG8aIShQ0x9IUc-ButboFKTU-VR7_LaUdUKG5VxFu3g8w=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 22758,
+      "md5": "9c1fa241a910",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-28.webp",
+      "category": "hotels",
+      "original": "imgi_97_AHRPTWlvJR-f-Fv39bMpLHxGaDiifhUdAgr4XXGFh-jM2tWlWyx2_ZO9RsjSAkUN2pKKvjSv-fGojNK9kY9hbCsaI-R9JAd14nWRq5hItQCS0JCybvv9TjUNcVITh4nOyirO5Svm74DkmA=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 27054,
+      "md5": "56e1c2b63293",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-29.webp",
+      "category": "hotels",
+      "original": "imgi_98_AHRPTWlZCw5Ti-ra62Swxiq8Xn70MgH9NLCb5gozcX4RaBIAQlRD5KTS6po0ttYh_bFk6XZAqI7aReN2bXkUcexLbykW32so-vBS1oRi1qjV0evhglY5Pi13E6Y6mY-xx5GFCCfhNrof=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 35414,
+      "md5": "dd72af517615",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-listing-30.webp",
+      "category": "hotels",
+      "original": "imgi_99_AHRPTWlu25-ByLSmBL_GWAB-CXc-uxDaMkCLBbcqBzH4tavZsXdmiuVYxI_MXCgaLHOXmaEfDiu3Q4Snzh2L_PhRvZn0XL5XNGG7ZBBrWV2no1uZ73wdktVniBJI_QujLq6SqPKK5Q6ueq9FGc9j=w574-h384-n-k-rw-no-v1.webp",
+      "bytes": 20346,
+      "md5": "08b4c1954e6a",
+      "note": "574x384 preferred resolution",
+      "width": 574,
+      "height": 384
+    },
+    {
+      "path": "/assets/hotels/hotel-thumb-02.jpg",
+      "category": "hotels",
+      "original": "imgi_9_AHRPTWn1ChUL76xYaRo-3P-cAymxLNspAZWhK_kFeS0cHX_V-8TEO0wDORHwlgjJ_yx8btaCb03encJnwV3lVsPwIx52ygzumbNdJELiaftRAAjDgFsahOcaY3dXwtNOI2y72Bo2URFzsQ=w114-h114-n-k-no-v1-rj.jpg",
+      "bytes": 5114,
+      "md5": "65b87206e956",
+      "note": "small listing thumb",
+      "width": 114,
+      "height": 114
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-01.jpg",
+      "category": "hotels",
+      "original": "imgi_248_1ea7906e60f06b36f79798a323a7ca60.jpg",
+      "bytes": 153641,
+      "md5": "b60430eb0010",
+      "note": "1536x1024 gallery",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-02.jpg",
+      "category": "hotels",
+      "original": "imgi_249_f176ffc216708cf4e8112dfb04528b16.jpg",
+      "bytes": 140085,
+      "md5": "ae3851df4345",
+      "note": "1536x1024 gallery",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-03.jpg",
+      "category": "hotels",
+      "original": "imgi_250_ae1102fa_z.jpg",
+      "bytes": 139218,
+      "md5": "85fe46d74d02",
+      "note": "1000x941 gallery",
+      "width": 1000,
+      "height": 941
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-04.jpg",
+      "category": "hotels",
+      "original": "imgi_251_6f0acbff_z.jpg",
+      "bytes": 109945,
+      "md5": "5e55f4ab4650",
+      "note": "667x1000 gallery",
+      "width": 667,
+      "height": 1000
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-05.jpg",
+      "category": "hotels",
+      "original": "imgi_253_2ae9ec98867853e2b1be64cc63cadd0b.jpg",
+      "bytes": 90584,
+      "md5": "236032adf84f",
+      "note": "960x640 gallery",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-06.jpg",
+      "category": "hotels",
+      "original": "imgi_254_353ee406_z.jpg",
+      "bytes": 126486,
+      "md5": "a772c5483f53",
+      "note": "1000x750 gallery",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-07.jpg",
+      "category": "hotels",
+      "original": "imgi_255_547b95ccea43698a6a3ef18b335c04aa.jpg",
+      "bytes": 702889,
+      "md5": "1df9c188e1cf",
+      "note": "2048x1365 gallery",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-08.jpg",
+      "category": "hotels",
+      "original": "imgi_260_413ddafad9ebfe50b7f25d74adeddf70.jpg",
+      "bytes": 443229,
+      "md5": "4fc89f14c2ff",
+      "note": "2048x1365 gallery",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-09.jpg",
+      "category": "hotels",
+      "original": "imgi_261_122a155b_z.jpg",
+      "bytes": 104428,
+      "md5": "3ed7916c6b7c",
+      "note": "1000x667 gallery",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-10.jpg",
+      "category": "hotels",
+      "original": "imgi_265_2e630779f9b3a27eea031c7490233d64.jpg",
+      "bytes": 168980,
+      "md5": "ea82345e9d33",
+      "note": "1080x720 gallery",
+      "width": 1080,
+      "height": 720
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-11.jpg",
+      "category": "hotels",
+      "original": "imgi_267_da7d422198abb0055c4261bdeb7552d9.jpg",
+      "bytes": 78266,
+      "md5": "a0084f78baa0",
+      "note": "1080x810 gallery",
+      "width": 1080,
+      "height": 810
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-12.jpg",
+      "category": "hotels",
+      "original": "imgi_268_5697421_18081913510067536301.jpg",
+      "bytes": 414482,
+      "md5": "71a63dfc4504",
+      "note": "2048x1536 gallery",
+      "width": 2048,
+      "height": 1536
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-13.jpg",
+      "category": "hotels",
+      "original": "imgi_269_f0ac92a2d8b962c845ee67bdc03a17a8.jpg",
+      "bytes": 91332,
+      "md5": "a76172b1ceff",
+      "note": "1080x810 gallery",
+      "width": 1080,
+      "height": 810
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-14.jpg",
+      "category": "hotels",
+      "original": "imgi_270_88677bac03ca8fc4dbfd5aecc343085f.jpg",
+      "bytes": 231709,
+      "md5": "6b0c7a669adb",
+      "note": "2048x1366 gallery",
+      "width": 2048,
+      "height": 1366
+    },
+    {
+      "path": "/assets/hotels/hotel-gallery-15.jpg",
+      "category": "hotels",
+      "original": "imgi_271_7eb0496d_z.jpg",
+      "bytes": 147930,
+      "md5": "ecbb7e39f4bd",
+      "note": "1000x667 gallery",
+      "width": 1000,
+      "height": 667
+    }
+  ],
+  "total": 196,
+  "source_total": 271,
+  "deduped_from": 75
+}

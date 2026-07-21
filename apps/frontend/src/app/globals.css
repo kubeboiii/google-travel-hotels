@@ -1,9 +1,40 @@
 @import "tailwindcss";
 
+/*
+ * Font stack reference (matches Google Travel computed styles):
+ * - Google Sans, Roboto → self-hosted via next/font/google
+ * - Helvetica, Helvetica Neue, Arial → system fonts (no install required)
+ */
 @theme inline {
-  --font-sans: var(--font-geist);
+  --font-google-sans: var(--font-google-sans);
+  --font-roboto: var(--font-roboto);
+  --font-helvetica: Helvetica, "Helvetica Neue", Arial, sans-serif;
+  --font-helvetica-neue: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-arial: Arial, Helvetica, sans-serif;
+  --font-sans: var(--font-google-sans);
+}
+
+:root {
+  /* Google Travel tokens (from live computed styles) */
+  --gt-bg: #ffffff;
+  --gt-text: #1f1f1f;
+  --gt-text-secondary: #3c4043;
+  --gt-text-muted: #70757a;
+  --gt-icon: #444746;
+  --gt-icon-muted: #5f6368;
+  --gt-blue: #1a73e8;
+  --gt-blue-dark: #1967d2;
+  --gt-pill-text: #202124;
+  --gt-pill-border: #dadce0;
+  --gt-pill-active-bg: #e8f0fe;
+  --gt-pill-active-text: #1967d2;
+  --gt-header-border: #e8eaed;
+  --gt-divider: #dadce0;
 }
 
 body {
   margin: 0;
+  font-family: var(--font-google-sans), var(--font-roboto), sans-serif;
+  background-color: var(--gt-bg);
+  color: var(--gt-text);
 }
