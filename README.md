@@ -70,6 +70,11 @@ cd apps/backend && uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 80
 
 - Root: `GET http://localhost:8000/`
 - Health: `GET http://localhost:8000/api/v1/health`
+- Location: `GET http://localhost:8000/api/v1/locations/{slug}`
+- Destinations: `GET http://localhost:8000/api/v1/destinations?location={slug}`
+- Hotels: `GET http://localhost:8000/api/v1/hotels?location={slug}&...filters`
+- Hotel detail: `GET http://localhost:8000/api/v1/hotels/{hotel_id}`
+- Price histogram: `GET http://localhost:8000/api/v1/hotels/price-histogram?location={slug}`
 - Docs: `http://localhost:8000/docs`
 
 ## Database Migrations
@@ -95,3 +100,4 @@ uv run alembic upgrade head
 | Variable | Default | Description |
 |---|---|---|
 | `NEXT_PUBLIC_API_URL` | `http://localhost:8000` | Backend API base URL |
+| `NEXT_PUBLIC_MAPBOX_TOKEN` | — | Mapbox public token (`pk....`) for the interactive map |
