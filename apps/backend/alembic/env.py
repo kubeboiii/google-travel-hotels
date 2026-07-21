@@ -6,8 +6,8 @@ from sqlalchemy import engine_from_config, pool
 from app.config import settings
 from app.database import Base
 
-# Import models here so Alembic can detect them for autogenerate.
-# from app.models import example  # noqa: F401
+# Import models so Alembic autogenerate detects them.
+import app.models  # noqa: F401
 
 config = context.config
 config.set_main_option("sqlalchemy.url", settings.database_url)
